@@ -215,7 +215,7 @@ MIT License - See LICENSE file for details
 
 ## 👨‍💼 Author
 
-**Meghamala-13**
+**Mallavarpu.Meghamala**
 
 ## 📞 Support
 
